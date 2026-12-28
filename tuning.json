@@ -14,12 +14,116 @@
             "value": 1
         },
         {
-            "key": "raid_fee",
+            "key": "chain_steps",
+            "value": 2
+        },
+        {
+            "key": "survey_seconds",
+            "value": 2
+        },
+        {
+            "key": "clinic_fee",
+            "value": 20
+        },
+        {
+            "key": "camp_hours",
+            "value": 1
+        },
+        {
+            "key": "camp_heal",
+            "value": 3
+        },
+        {
+            "key": "quarters_heal",
+            "value": 1.5
+        },
+        {
+            "key": "quarters_morale",
+            "value": 5
+        },
+        {
+            "key": "meal_cost",
+            "value": 30
+        },
+        {
+            "key": "meal_morale",
+            "value": 10
+        },
+        {
+            "key": "morale_fight",
+            "value": 10
+        },
+        {
+            "key": "morale_wound",
+            "value": 5
+        },
+        {
+            "key": "morale_low",
+            "value": 25
+        },
+        {
+            "key": "morale_high",
+            "value": 75
+        },
+        {
+            "key": "low_aim",
+            "value": 10
+        },
+        {
+            "key": "low_work",
+            "value": 0.1
+        },
+        {
+            "key": "high_aim",
+            "value": 5
+        },
+        {
+            "key": "camp_reward",
+            "value": 10
+        },
+        {
+            "key": "dig_stock",
             "value": 100
         },
         {
-            "key": "chain_steps",
-            "value": 2
+            "key": "restore_stock",
+            "value": 200
+        },
+        {
+            "key": "restore_parts",
+            "value": 20
+        },
+        {
+            "key": "restore_care",
+            "value": 300
+        },
+        {
+            "key": "split_cost",
+            "value": 5
+        },
+        {
+            "key": "combine_cost",
+            "value": 5
+        },
+        {
+            "key": "gift_credits",
+            "value": 50
+        },
+        {
+            "key": "gift_parts",
+            "value": 5
+        },
+        {
+            "key": "streak_week_bonus",
+            "value": 0.1
+        },
+        {
+            "key": "streak_bonus_max",
+            "value": 0.5
+        },
+        {
+            "key": "raid_fee",
+            "value": 100
         },
         {
             "key": "research_all",
@@ -28,6 +132,10 @@
         {
             "key": "frame_meter",
             "value": 1
+        },
+        {
+            "key": "free_base",
+            "value": 0
         },
         {
             "key": "stick_dead_zone",
@@ -72,6 +180,58 @@
         {
             "key": "view_pan",
             "value": 0.6
+        },
+        {
+            "key": "free_seed",
+            "value": 1113
+        },
+        {
+            "key": "free_storm_minutes",
+            "value": 60
+        },
+        {
+            "key": "free_rivals",
+            "value": 0
+        },
+        {
+            "key": "free_money",
+            "value": 1000
+        },
+        {
+            "key": "free_biome_basin",
+            "value": 1
+        },
+        {
+            "key": "free_biome_dunes",
+            "value": 1
+        },
+        {
+            "key": "free_biome_frost",
+            "value": 1
+        },
+        {
+            "key": "free_biome_ash",
+            "value": 1
+        },
+        {
+            "key": "free_biome_mire",
+            "value": 1
+        },
+        {
+            "key": "free_biome_glass",
+            "value": 1
+        },
+        {
+            "key": "free_ore",
+            "value": 0
+        },
+        {
+            "key": "free_refined",
+            "value": 0
+        },
+        {
+            "key": "free_parts",
+            "value": 0
         }
     ]
 }
